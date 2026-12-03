@@ -1,0 +1,16 @@
+/* العمل دون شبكة (الأمر 1): يُحمَّل من offline_ui.js وadmin_offline.js فقط حين تعمل الميزة، فلا يزيد التحميل الأول */
+/* عدّاد «زيارات محفوظة لم تُرسل» في الشريط العلوي قبل زر الوضع */
+#top .offq{position:relative;flex:none;display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:var(--tap);min-width:var(--tap);padding:0 10px;border:0;border-radius:14px;background:transparent;color:var(--bar-ink);font:inherit;font-weight:700;cursor:pointer}
+#top .offq:active{background:rgba(255,255,255,.14)}
+#top .offq .offq-n{background:var(--gold);color:#fff;border-radius:var(--r-pill);min-width:22px;padding:0 6px;line-height:22px;font-size:var(--fs-xs);text-align:center}
+/* شريط «انتهت جلستك» وتنبيه التخزين */
+.offbar{display:flex;align-items:center;gap:var(--s3);flex-wrap:wrap;margin:var(--s2) var(--s3);padding:10px 14px;border-radius:14px;background:var(--info-soft);color:var(--info);font-size:var(--fs-s);font-weight:600;line-height:1.6}
+.offbar.warn{background:var(--warn-soft);color:var(--warn)}
+.offbar>span,.offbar>.offbar-t{flex:1 1 200px;min-width:0}
+.offbar .offbar-t{display:flex;flex-direction:column;gap:2px}
+.offbar .btn{flex:none;min-height:44px}
+/* بطاقة زيارة محفوظة أو معلّقة */
+.offit .row{display:flex}
+.offit .btn{min-height:44px}
+.sheet .offit{box-shadow:none}
+@media (max-width:360px){#top .offq{padding:0 6px}}
